@@ -41,7 +41,8 @@ export function Idea() {
           <h3>Pair with MetaMask</h3>
           <p class="mt-2">
             In MetaMask: <strong>Add hardware wallet → QR-based</strong>, then scan the code Bunker shows.
-            Rabby works the same way.
+            Rabby works the same way. A website that supports Bunker pairs directly, no extension, and
+            can be given a single address instead of the whole key set.
           </p>
         </li>
       </ol>

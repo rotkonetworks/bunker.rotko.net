@@ -59,7 +59,7 @@ export const RELEASE = {
     live: true,
     label: "Direct APK",
     host: "bunker.rotko.net",
-    url: "https://bunker.rotko.net/Bunker-v0.1.2.apk",
+    url: "https://bunker.rotko.net/Bunker-v0.2.2.apk",
   },
   fdroid: {
     live: true,

@@ -19,11 +19,12 @@ export default function Hero() {
             <strong>BNB Smart Chain</strong>.
           </p>
           <p class="lead mt-4">
-            It pairs with MetaMask or Rabby over QR codes. The phone stays in airplane mode and the app
-            has no internet permission. Free and open source.
+            It pairs with MetaMask, Rabby, or a website directly, over QR codes. The phone stays in
+            airplane mode, the app has no internet permission, and it logs every time radio silence is
+            broken. Free and open source.
           </p>
           <div class="mt-8 flex flex-wrap gap-4">
-            <a href="https://bunker.rotko.net/Bunker-v0.1.2.apk" class="btn btn-primary">
+            <a href="https://bunker.rotko.net/Bunker-v0.2.2.apk" class="btn btn-primary">
               Download APK
             </a>
             <a href="https://foss.rotko.net/#bunker" class="btn btn-ghost">
@@ -37,7 +38,7 @@ export default function Hero() {
             </a>
           </div>
           <p class="mt-8">
-            <span class="badge">Version 0.1</span>
+            <span class="badge">Version 0.2</span>
             <span class="muted ml-3 text-[0.9em] inline-block">by <a href="https://rotko.net" rel="noopener">Rotko Networks</a></span>
             <span class="muted ml-3 text-[0.9em] inline-block">Android 8 or newer · <span class="whitespace-nowrap">Apache-2.0</span></span>
           </p>
